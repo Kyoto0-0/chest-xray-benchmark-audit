@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the per-image predictions, cite the preprint."
+title: "Negative stratum and score shift, not threshold choice, dominate reported operating characteristics of a chest-radiograph pneumonia classifier"
+type: software
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+version: 0.1.0
+date-released: "2026-11-07"
+license: MIT
+repository-code: "https://github.com/TODO/TODO"
+preferred-citation:
+  type: article
+  title: "Negative stratum and score shift, not threshold choice, dominate reported operating characteristics of a chest-radiograph pneumonia classifier"
+  year: 2026
+  authors:
+    - family-names: "TODO"
+      given-names: "TODO"

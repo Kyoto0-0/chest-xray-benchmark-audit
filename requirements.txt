@@ -1,0 +1,13 @@
+# Versions as reported in the run this repository documents (Colab A100, 2026).
+# On another stack use what the platform provides and record it in REPRODUCE.md;
+# do not silently upgrade torch and expect the same numbers.
+torch==2.14.1
+torchvision==0.29.1
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+Pillow>=10.0
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66
