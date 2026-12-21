@@ -1,5 +1,27 @@
 # Negative stratum and score shift, not threshold choice, dominate reported operating characteristics of a chest-radiograph pneumonia classifier
 
+[![Live Zero-Upload Browser Auditor](https://img.shields.io/badge/Live%20Auditor-Zero%20Upload%20Browser%20Tool-1b5e57?style=flat-square)](https://shambasha.netlify.app/auditor.html)
+[![Preprint v2 (Not Peer-Reviewed)](https://img.shields.io/badge/Preprint%20v2-10.20944%2Fpreprints202611.1186.v2-9b2c2c?style=flat-square)](https://doi.org/10.20944/preprints202611.1186.v2)
+[![Zenodo Archive](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24031447-2b547e?style=flat-square)](https://doi.org/10.5281/zenodo.24031447)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7176--9114-52524e?style=flat-square)](https://orcid.org/0009-0000-7176-9114)
+
+- **Live Zero-Upload Browser Auditor:** https://shambasha.netlify.app/auditor.html
+- **Preprint v2 (not peer-reviewed):** https://doi.org/10.20944/preprints202611.1186.v2
+- **Zenodo Archive:** https://doi.org/10.5281/zenodo.24031447
+- **ORCID:** https://orcid.org/0009-0000-7176-9114
+
+| Metric | Verified Result |
+|---|---|
+| **Cohort** | NIH ChestX-ray14 (555 pneumonia positives held fixed; 9,861 healthy controls vs 7,078 co-prevalent disease: effusion, oedema, or atelectasis) |
+| **Discrimination drop** | AUROC 0.759 (95% CI 0.740–0.777) -> 0.589 (95% CI 0.563–0.615) |
+| **Specificity collapse** | Matched-90% sensitivity 0.459 -> 0.129; frozen validation threshold 0.262 -> 0.039 |
+| **Calibration vs ranking** | Closed-form prior shift (`-ln(57.678) = -4.055`) cut validation ECE 0.195 -> 0.008 with zero operating-point shift |
+
+**Limitations & Status:** Single-seed, single-split, single-author methodological audit released as a preprint (not peer-reviewed; v2 DOI above).
+No clinical-readiness claim; co-prevalent negatives were withheld from training, the validation threshold was located on 88 positives, and label-noise bounds were not tested.
+
+---
+
 Code, configuration and per-image predictions for the audit described in the preprint.
 
 **Status: draft v0.1** — the results in `results/` are from the run reported below; the paper is under revision (see §5).
