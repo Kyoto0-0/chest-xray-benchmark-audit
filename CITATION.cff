@@ -1,18 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this code or the per-image predictions, cite the preprint."
+message: "If you use this code or audit specification, please cite the preprint below."
 title: "Negative stratum and score shift, not threshold choice, dominate reported operating characteristics of a chest-radiograph pneumonia classifier"
 type: software
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
-version: 0.1.0
-date-released: "2026-11-07"
+  - family-names: "Shaik"
+    given-names: "Amanath Basha"
+    orcid: "https://orcid.org/0009-0000-7176-9114"
+version: "2.0.0"
+date-released: "2026-12-04"
+doi: "10.20944/preprints202611.1186.v2"
 license: MIT
-repository-code: "https://github.com/TODO/TODO"
+repository-code: "https://github.com/Kyoto0-0/chest-xray-benchmark-audit"
+url: "https://shambasha.netlify.app/auditor.html"
 preferred-citation:
   type: article
   title: "Negative stratum and score shift, not threshold choice, dominate reported operating characteristics of a chest-radiograph pneumonia classifier"
   year: 2026
+  month: 12
+  doi: "10.20944/preprints202611.1186.v2"
+  url: "https://doi.org/10.20944/preprints202611.1186.v2"
+  journal: "Preprints.org (not peer-reviewed)"
   authors:
-    - family-names: "TODO"
-      given-names: "TODO"
+    - family-names: "Shaik"
+      given-names: "Amanath Basha"
+      orcid: "https://orcid.org/0009-0000-7176-9114"

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 262" width="1040" height="262" role="img" aria-labelledby="t d">
+  <title id="t">Fig 3 — Reproducible Negative-Stratum Audit Pipeline</title>
+  <desc id="d">Four-stage pipeline from patient-disjoint NIH ChestX-ray14 split to fixed EfficientNet-B0 with prior correction, fixed 555-positive multi-stratum evaluation, and reproducible verification.</desc>
+  <style>
+    .kicker { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9b2c2c; letter-spacing: 0.08em; }
+    .fig-title { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #171614; }
+    .panel-title { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #171614; }
+    .panel-sub { font: 500 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5c5951; }
+    .label { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #3c3a35; }
+    .label-sm { font: 500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5c5951; }
+    .mono { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #171614; }
+    .mono-sm { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5c5951; }
+    .mono-crim { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #9b2c2c; }
+    .mono-teal { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #1b5e57; }
+    .caption { font: 500 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5c5951; }
+  </style>
+  <rect x="0.75" y="0.75" width="1038.5" height="260.5" rx="10" fill="#fcfbf8" stroke="#d8d3c8" stroke-width="1.5"/>
+
+  <text x="30" y="30" class="kicker">FIG. 3  |  EXPERIMENTAL ARCHITECTURE &amp; VERIFICATION PIPELINE</text>
+  <text x="30" y="52" class="fig-title">One Fixed Model, One Frozen Threshold, Multiple Negative Regimes</text>
+  <line x1="30" y1="64" x2="1010" y2="64" stroke="#d8d3c8" stroke-width="1"/>
+  <rect x="30" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#1b5e57" stroke-width="1.4"/>
+  <rect x="30" y="80" width="224" height="24" rx="5" fill="#e3eeec"/>
+  <rect x="30" y="98" width="224" height="6" fill="#e3eeec"/>
+  <text x="42" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#1b5e57;letter-spacing:0.06em;">STAGE 01</text>
+  <text x="42" y="124" class="panel-title" style="font-size:12px;">Patient-Disjoint Cohort</text>
+  <text x="42" y="143.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">NIH ChestX-ray14</text>
+  <text x="42" y="156.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">68,870 radiographs used</text>
+  <text x="42" y="170.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 46,238 train (788 pos)</text>
+  <text x="42" y="183.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 5,138 val (88 pos)</text>
+  <text x="42" y="197.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• 17,494 held-out test</text>
+  <text x="42" y="210.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Co-prev. withheld from train</text>
+  <line x1="258" y1="153.0" x2="277" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="277,148.5 283,153.0 277,157.5" fill="#171614"/>
+  <rect x="282" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#2b547e" stroke-width="1.4"/>
+  <rect x="282" y="80" width="224" height="24" rx="5" fill="#e6ecf3"/>
+  <rect x="282" y="98" width="224" height="6" fill="#e6ecf3"/>
+  <text x="294" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#2b547e;letter-spacing:0.06em;">STAGE 02</text>
+  <text x="294" y="124" class="panel-title" style="font-size:12px;">Fixed Model &amp; Prior Shift</text>
+  <text x="294" y="143.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">EfficientNet-B0 (1 seed)</text>
+  <text x="294" y="156.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">pos_weight = 57.68 only</text>
+  <text x="294" y="170.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• No resampling/sampler</text>
+  <text x="294" y="183.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Shift: −ln(57.678) = −4.055</text>
+  <text x="294" y="197.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Val ECE: 0.195 → 0.008</text>
+  <text x="294" y="210.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Frozen τ = 0.00136 (val 90%)</text>
+  <line x1="510" y1="153.0" x2="529" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="529,148.5 535,153.0 529,157.5" fill="#171614"/>
+  <rect x="534" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#9b2c2c" stroke-width="1.4"/>
+  <rect x="534" y="80" width="224" height="24" rx="5" fill="#f5e4e4"/>
+  <rect x="534" y="98" width="224" height="6" fill="#f5e4e4"/>
+  <text x="546" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#9b2c2c;letter-spacing:0.06em;">STAGE 03</text>
+  <text x="546" y="124" class="panel-title" style="font-size:12px;">Negative-Stratum Audit</text>
+  <text x="546" y="143.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Same 555 positives fixed</text>
+  <text x="546" y="156.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Arm A: 9,861 healthy</text>
+  <text x="546" y="170.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">  AUROC 0.759 · Spec 0.262</text>
+  <text x="546" y="183.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Arm B: 7,078 co-prev.*</text>
+  <text x="546" y="197.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">  AUROC 0.589 · Spec 0.039</text>
+  <text x="546" y="210.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Ext: C1 / C3 / C4 shifts</text>
+  <line x1="762" y1="153.0" x2="781" y2="153.0" stroke="#171614" stroke-width="1.8"/>
+  <polygon points="781,148.5 787,153.0 781,157.5" fill="#171614"/>
+  <rect x="786" y="80" width="224" height="146" rx="6" fill="#f6f3ec" stroke="#8a6220" stroke-width="1.4"/>
+  <rect x="786" y="80" width="224" height="24" rx="5" fill="#f4ece0"/>
+  <rect x="786" y="98" width="224" height="6" fill="#f4ece0"/>
+  <text x="798" y="96" style="font:700 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#8a6220;letter-spacing:0.06em;">STAGE 04</text>
+  <text x="798" y="124" class="panel-title" style="font-size:12px;">Reproducible Verification</text>
+  <text x="798" y="143.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">Zero-drift claim checks</text>
+  <text x="798" y="156.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• src/audit.py (full run)</text>
+  <text x="798" y="170.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• verify_results.py (CI/math)</text>
+  <text x="798" y="183.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Zenodo 40,181-row CSV</text>
+  <text x="798" y="197.0" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">• Live Browser Auditor:</text>
+  <text x="798" y="210.5" style="font:500 9.6px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;fill:#3c3a35;">  shambasha.netlify.app</text>
+  <text x="30" y="245" class="caption">*Arm B co-prevalent disease = effusion, oedema, or atelectasis (pneumonia absent). Single-seed, single-split preprint (not peer-reviewed).</text>
+</svg>
