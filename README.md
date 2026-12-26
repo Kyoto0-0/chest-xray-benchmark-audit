@@ -7,10 +7,11 @@
 [![Live Zero-Upload Browser Auditor](https://img.shields.io/badge/Live%20Auditor-Zero%20Upload%20Browser%20Tool-1b5e57?style=flat-square)](https://shambasha.netlify.app/auditor.html)
 [![Preprint v2 (Not Peer-Reviewed)](https://img.shields.io/badge/Preprint%20v2-10.20944%2Fpreprints202611.1186.v2-9b2c2c?style=flat-square)](https://doi.org/10.20944/preprints202611.1186.v2)
 [![Zenodo Archive](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24031447-2b547e?style=flat-square)](https://doi.org/10.5281/zenodo.24031447)
+[![Code Archive (Zenodo)](https://img.shields.io/badge/Code%20DOI-10.5281%2Fzenodo.24031448-2b547e?style=flat-square)](https://doi.org/10.5281/zenodo.24031448)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7176--9114-52524e?style=flat-square)](https://orcid.org/0009-0000-7176-9114)
 [![License: MIT](https://img.shields.io/badge/License-MIT-8a6220?style=flat-square)](LICENSE.txt)
 
-[Live Browser Auditor](https://shambasha.netlify.app/auditor.html) · [Preprint v2 (DOI)](https://doi.org/10.20944/preprints202611.1186.v2) · [Zenodo Data Archive](https://doi.org/10.5281/zenodo.24031447) · [Portfolio](https://shambasha.netlify.app/) · [ORCID](https://orcid.org/0009-0000-7176-9114)
+[Live Browser Auditor](https://shambasha.netlify.app/auditor.html) · [Preprint v2 (DOI)](https://doi.org/10.20944/preprints202611.1186.v2) · [Zenodo Data Archive](https://doi.org/10.5281/zenodo.24031447) · [Zenodo Code DOI](https://doi.org/10.5281/zenodo.24031448) · [Portfolio](https://shambasha.netlify.app/) · [ORCID](https://orcid.org/0009-0000-7176-9114)
 
 </div>
 
@@ -125,7 +126,7 @@ PROFILE_README_Kyoto0-0.md  standalone GitHub profile README text
 
 ## 6. Cite
 
-See [`CITATION.cff`](CITATION.cff) or use the GitHub **Cite this repository** button in the sidebar.
+See [`CITATION.cff`](CITATION.cff) or use the GitHub **Cite this repository** button in the sidebar. Software archive DOI: [`10.5281/zenodo.24031448`](https://doi.org/10.5281/zenodo.24031448).
 
 <details>
 <summary>BibTeX (Preprint v2, not peer-reviewed)</summary>

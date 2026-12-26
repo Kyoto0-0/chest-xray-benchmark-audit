@@ -9,6 +9,10 @@ authors:
 version: "2.0.0"
 date-released: "2026-12-04"
 doi: "10.20944/preprints202611.1186.v2"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24031448"
+    description: "Zenodo software archive of this repository"
 license: MIT
 repository-code: "https://github.com/Kyoto0-0/chest-xray-benchmark-audit"
 url: "https://shambasha.netlify.app/auditor.html"
